@@ -1,8 +1,126 @@
 <html>
-    <header></header>
+    <header>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+        <style>
+            * {
+
+                padding: 0; 
+                background-color: black;
+                font-family: Inter;
+                color: white;
+                text-align: center;
+            }
+
+            h1 {
+                font-size: clamp(3rem, 4rem, 5rem);
+            }
+
+            h2 {
+                font-size: clamp(3rem, 3rem, 4rem);
+            }
+
+            h3 {
+                font-size: 2rem
+            }
+
+            p {
+                font-size: clamp(2rem, 2rem, 3rem);
+            }
+
+            ul {
+                font-size: clamp(2rem, 2rem, 4rem);
+            }
+
+            @keyframes animation_logo {
+                from{width: 60vw;}
+                to {width: 10dvh;}
+            }
+
+            @keyframes fade_in {
+                from{opacity: 0%;}
+                to{opacity: 100%;}
+            }
+
+            #logo {
+                z-index: 1;
+                width: 60vw;
+                height: auto;
+                animation-name: animation_logo;
+                animation-duration: 1s;
+                animation-delay: 0.5s;
+                animation-fill-mode: forwards;
+                animation-timing-function: cubic-bezier(0.455, 0.03, 0.515, 0.955);
+            }
+
+            #secMain {
+                animation-name: fade_in;
+                animation-duration: 1s;
+                animation-delay: 1s;
+                animation-fill-mode: backwards;
+            }
+
+            .secContent {
+                padding: 2vw;
+            }
+
+        </style>
+    </header>
     <body>
-        <h1>C-Clear Headlights</h1>
-        <h2>Cleaner, Clearer, Safer.</h2>
+        <head>
+            <img id="Logo" src="Images/Logo.png">
+        </head>
+        <div id="secMain">
+            <hr>
+            <div id="sec1">
+                <h1>Mobile Headlight Restoration/Polishing.</h1>
+                <p>Cleaner, Clearer, Safer.</p>
+                <h3>A Suffolk Based Mobile Service.</h3>
+            </div>
+            <hr>
+            <br>
+            <h1>Services:</h1>
+            <br>
+            <h2>Headlight:</h2>
+            <ul>
+                <li><b>Elite Tier</b> - Headlight Re-Lacquer. <b>Starting from £80</b></li>
+                <li><b>Base Tier</b> - Headlight Polishing. <b>Starting from £50</b></li>
+            </ul>
+            <h2>Body:</h2>
+            <ul>
+                <li><b>Base Tier</b> - Body Panel Polishing. <b>Starting from £50</b></li>
+            </ul>
+            <br>
+            <h1>Deals:</h1>
+            <ul>
+                <li><b>Ultimate Package Deal &#40;Headlights&#41;</b>- Buy the Elite Tier Service and add-on the Base Tier Service for <b>just £20.</b> *</li><br>
+                <li><b>Base Tier Deal &#40;Bodywork&#41;</b>- Need multiple bodypanels polished? Contact us and <b>we'll give you an exclusive deal!</b></li>
+            </ul>
+            <br><br><br><br>
+            <p>* Please Note - The base tier add-on will require another booking at least 24 hours after re-Lacquer to prevent smearing/streaks.</p>
+            <hr>
+            <br><br>
+            <h1>Contact Us</h1>
+            <h3>To book or for any enquiries.</h3>
+            <br><br>
+
+            <div id="secCont">
+                <a href="mailto:c.clearsuffolk@gmail.com" class="secContent"><img src="Images/Email.png" style="width: 6dvh;"></a>
+
+                <a href="https://www.instagram.com/c_clear.headlights/" class="secContent" target="_blank"><img src="Images/Instagram.png" style="width: 4dvh;"></a>
+
+                <a href="https://www.facebook.com/profile.php?id=61593961161843" class="secContent" target="_blank"><img src="Images/Facebook.png" style="width: 4dvh;"></a>
+            </div>
+
+            <br><br><br><br><br><br>
+            <hr>
+
+            <footer>
+                <p>&copydev-m0narch - Philippians 4:13</p>
+            </footer>
+        </div>
     </body>
-    <footer></footer>
 </html>
